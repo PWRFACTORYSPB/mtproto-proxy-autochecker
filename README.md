@@ -1,6 +1,6 @@
 # MTProto / Proxy AutoChecker
 
-**FACTRON · Windows x64 · v4.2**
+**Windows x64 · v4.2**
 
 Проверка списков прокси в двух независимых режимах: **MTProto** для Telegram и **HTTP / SOCKS** для HTTP, HTTPS, SOCKS4 и SOCKS5.
 
